@@ -1,6 +1,6 @@
-# Blog REST API — Node.js + Express + MongoDB
+# Blog REST API: Node.js + Express + MongoDB
 
-> A structured MVC REST API backend for a blogging platform — supporting posts, nested comments, and like/unlike interactions, built with Express 5 and Mongoose.
+> A structured MVC REST API backend for a blogging platform: supporting posts, nested comments, and like/unlike interactions, built with Express 5 and Mongoose.
 
 ---
 
